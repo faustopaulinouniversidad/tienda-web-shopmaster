@@ -1,6 +1,7 @@
 "use strict";
 
 document.addEventListener("DOMContentLoaded", () => {
+    console.log("Contenido cargado, window.jspdf es:", window.jspdf);
   const API_URL = "https://fakestoreapi.com/products";
 
   const productsContainer = document.getElementById("products-container");
