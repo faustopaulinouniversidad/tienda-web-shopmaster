@@ -1,0 +1,146 @@
+:root {
+  --primary: #007bff;   /* Azul eléctrico */
+  --secondary: #28a745; /* Verde compra */
+  --bg: #ffffff;
+  --text: #343a40;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* Links */
+a {
+  text-decoration: none;
+}
+
+/* Logo */
+.logo-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #ffffff;
+}
+
+/* Hero */
+.hero-section {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 123, 255, 0.03),
+    rgba(40, 167, 69, 0.03)
+  );
+}
+
+.hero-image {
+  max-height: 320px;
+  object-fit: cover;
+}
+
+/* Botones personalizados (manteniendo Bootstrap) */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #0062cc;
+  border-color: #0062cc;
+}
+
+.btn-success {
+  background-color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.btn-success:hover,
+.btn-success:focus {
+  background-color: #218838;
+  border-color: #218838;
+}
+
+/* Cards */
+.product-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  border-radius: 0.8rem;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+}
+
+.product-title {
+  font-size: 0.95rem;
+}
+
+.product-card .card-text {
+  min-height: 48px;
+}
+
+/* Imagen productos */
+.product-image-wrapper img,
+.modal-product-image {
+  object-fit: contain;
+}
+
+.object-fit-contain {
+  object-fit: contain;
+}
+
+/* Offcanvas carrito */
+#cart-items {
+  max-height: calc(100vh - 220px);
+  overflow-y: auto;
+}
+
+.cart-item img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+/* Badge carrito */
+#cart-count {
+  font-size: 0.65rem;
+}
+
+/* Modal detalles */
+.modal-product-image {
+  max-height: 300px;
+}
+
+/* Alertas flotantes */
+#liveAlertPlaceholder .alert {
+  min-width: 260px;
+}
+
+/* Footer */
+footer {
+  background-color: #ffffff;
+}
+
+/* Responsivo */
+@media (max-width: 767.98px) {
+  .hero-section .text-md-end {
+    text-align: center !important;
+  }
+
+  .hero-image {
+    max-width: 80%;
+    margin-top: 1rem;
+  }
+}
